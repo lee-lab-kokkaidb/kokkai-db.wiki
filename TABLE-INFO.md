@@ -12,7 +12,7 @@
 | INFO         | 会議Id  | 発言Id       | 発言者Id  | 発言内容 | 登録日時               | 発言長さ | 会議日  |
 
 
-## t_talker (発言者情報) →大体 AS b
+## t_talker (発言者情報) →大体 AS c
 | COLLUMN_NAME 	| talker_id 	| sys_tp                     	| conf_id 	| talker_name    	| talker_jname       	| parties       	| position       	| roles                    	| reg_dt                 	|
 |--------------	|-----------	|----------------------------	|---------	|----------------	|--------------------	|---------------	|----------------	|--------------------------	|------------------------	|
 | TYPE         	| int       	| text(len<=2)               	| int     	| text(len<=50)  	| text(len<=50)      	| text(len<=30) 	| text(len<=50)  	| text(len<=30)            	| time without time zone 	|
